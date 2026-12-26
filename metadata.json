@@ -1,0 +1,6 @@
+{
+  "name": "أساطير المستطيل",
+  "description": "بئر الأساطير التفاعلي ثلاثي الأبعاد — أشهر 40 لاعب كرة قدم في العالم بخط الرقعة العربي مع إحصائيات محدثة يومياً منذ 23/12/2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
